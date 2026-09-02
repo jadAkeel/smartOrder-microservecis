@@ -24,7 +24,7 @@ You can run the local demo with Docker Compose using the installation steps belo
 
 ## Features
 
-- Ten Maven modules covering shared code, infrastructure, and business services.
+- Ten Maven modules: nine deployable Spring Boot services plus one shared `common-library` module.
 - Authentication service with JWT creation/validation and BCrypt password hashing.
 - Spring Cloud Gateway for centralized API routing.
 - Eureka service registry for service discovery.
@@ -52,7 +52,7 @@ You can run the local demo with Docker Compose using the installation steps belo
 
 ## How It Works
 
-The repository contains an `ecommerce-microservices` parent project. Each service is a separate Spring Boot module, while `common-library` contains shared event objects, DTOs, and JWT/Kafka helpers.
+The repository contains an `ecommerce-microservices` parent project. Its nine deployable Spring Boot services are the service registry, API gateway, auth, product, order, inventory, payment, shipping, and notification services. The tenth Maven module, `common-library`, contains shared event objects, DTOs, and JWT/Kafka helpers and is not a microservice.
 
 Typical order flow:
 
